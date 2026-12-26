@@ -1,0 +1,14 @@
+Project Null SMP - automatic build
+
+This ZIP contains source code, not a compiled JAR.
+The included GitHub Actions workflow builds the JAR using Java 21 and Gradle whenever the project is pushed to GitHub, or when the workflow is manually started.
+
+After uploading the extracted project files to a GitHub repository:
+1. Open the repository's Actions tab.
+2. Select "Build ProjectNullSMP".
+3. Click "Run workflow" (or wait for the first push build).
+4. Open the successful workflow run and download the artifact named "ProjectNullSMP-Paper-1.20.6".
+5. Extract the artifact and upload ProjectNullSMP-1.0.0.jar to the server's plugins folder.
+
+Target: Paper 1.20.6, Java 21.
+This workflow has not been run in this environment; the JAR must be downloaded from a successful GitHub Actions run.
